@@ -1,0 +1,29 @@
+﻿PLAYBOOK
+
+COME SI APRE
+1. Estrai tutta la cartella (Windows: tasto destro sullo zip > Estrai tutto. Mac: doppio clic).
+2. Apri Playbook.html con Google Chrome o Microsoft Edge.
+   Se si apre un altro browser: tasto destro sul file > Apri con > Chrome o Edge.
+
+Non serve installare niente e non serve internet.
+
+COLLEGARE ARDUINO
+1. Collega il Nano al computer con un cavo USB che trasmetta anche i dati.
+2. Nel Playbook premi "Connetti scheda" e scegli la porta.
+3. Chiudi il Monitor seriale di Arduino IDE: la porta si usa da un programma alla volta.
+
+Senza scheda: attiva "Simulazione" nella barra in basso.
+
+SE LA PORTA NON COMPARE
+Molti Nano usano il chip CH340. Su Windows può servire il suo driver:
+cerca "CH340 driver" sul sito del produttore, WCH (wch-ic.com).
+
+CARICARE IL FIRMWARE
+Serve solo per un Nano nuovo. Apri firmware/playbook/playbook.ino con Arduino IDE,
+scegli la scheda "Arduino Nano" e premi Carica. Se fallisce, prova
+Strumenti > Processore > ATmega328P (Old Bootloader).
+
+WEBCAM E MICROFONO
+Il browser chiede il permesso: premi Consenti. Può richiederlo a ogni apertura.
+
+Calibrazioni e record restano nel browser di ogni computer: non viaggiano con la cartella.
