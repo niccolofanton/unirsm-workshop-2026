@@ -17,14 +17,15 @@ di design di UNIRSM, 9–11 dicembre 2026.
 ## Si parte da qui
 
 1. Installa [Claude Code](https://claude.ai/claude-code/desktop-download) e apri una
-   conversazione nuova.
+   conversazione nuova. Quando l'app chiede la cartella di lavoro, scegli la cartella
+   Documenti.
 2. Scrivi questo messaggio:
 
    ```text
-   Clona https://github.com/niccolofanton/unirsm-workshop-2026 e segui le istruzioni di PROMPT.md
+   Se manca Git installalo, poi clona https://github.com/niccolofanton/unirsm-workshop-2026 in Documenti/unirsm-workshop-2026 e segui le istruzioni di PROMPT.md
    ```
 
-3. Segui le domande dell'agente: installa Git, GitHub CLI, Node e Wrangler e ti fa
+3. Segui le domande dell'agente: installa Git, GitHub CLI e Node e ti fa
    accedere a GitHub e a Cloudflare.
 
 Alla fine il computer è pronto, l'agente conosce le regole del workshop e hai i
