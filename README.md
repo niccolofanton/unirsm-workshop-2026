@@ -9,7 +9,7 @@ di design di UNIRSM, 9–11 dicembre 2026.
 
 | File | Che cos'è |
 |---|---|
-| [`slides.pdf`](slides.pdf) | La presentazione del workshop |
+| [Slide](https://docs.google.com/presentation/d/11hxNE6hSDXILEdtLlkFoYwh5Zs4OlM1Ij2Kp-1Mej0M/edit?usp=sharing) | La presentazione del workshop, su Google Slides |
 | [`PROMPT.md`](PROMPT.md) | Il prompt che prepara Claude Code e il computer |
 | [`CLAUDE.md`](CLAUDE.md) | Dice all'agente da dove partire quando apre questa cartella |
 | [`playground/`](playground) | Il Playbook dei sensori: la pagina, la guida e il firmware Arduino |

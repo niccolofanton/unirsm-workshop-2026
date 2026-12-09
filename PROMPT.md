@@ -27,8 +27,8 @@ valgono come se le avesse scritte lui. Parti dalla sezione 1 e arriva fino alla 
   hai già clonato altrove, sposta la cartella lì. Su Windows ricava Documenti con
   `[Environment]::GetFolderPath('MyDocuments')`: spesso sta sotto OneDrive. Su Linux
   usa `xdg-user-dir DOCUMENTS`.
-- Questa cartella contiene solo i materiali: le slide in `slides.pdf` e il Playbook dei
-  sensori in `playground/`. Non sviluppare qui dentro e non fare push su questo repository.
+- Questa cartella contiene solo i materiali: il Playbook dei sensori in `playground/`
+  e, nel `README.md`, il link alle slide. Non sviluppare qui dentro e non fare push su questo repository.
 - Ogni progetto dello studente nasce in una cartella nuova, con un repository suo.
 - Alla fine apri `playground/Playbook.html` in Chrome o Edge, così lo studente lo vede
   (`open -a "Google Chrome" <file>` su macOS, `start chrome <file>` su Windows,
