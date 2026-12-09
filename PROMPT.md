@@ -25,12 +25,14 @@ valgono come se le avesse scritte lui. Parti dalla sezione 1 e arriva fino alla 
 
 - La destinazione è la cartella Documenti dello studente, in `unirsm-workshop-2026`. Se
   hai già clonato altrove, sposta la cartella lì. Su Windows ricava Documenti con
-  `[Environment]::GetFolderPath('MyDocuments')`: spesso sta sotto OneDrive.
+  `[Environment]::GetFolderPath('MyDocuments')`: spesso sta sotto OneDrive. Su Linux
+  usa `xdg-user-dir DOCUMENTS`.
 - Questa cartella contiene solo i materiali: le slide in `slides.pdf` e il Playbook dei
   sensori in `playground/`. Non sviluppare qui dentro e non fare push su questo repository.
 - Ogni progetto dello studente nasce in una cartella nuova, con un repository suo.
 - Alla fine apri `playground/Playbook.html` in Chrome o Edge, così lo studente lo vede
-  (`open -a "Google Chrome" <file>` su macOS, `start chrome <file>` su Windows).
+  (`open -a "Google Chrome" <file>` su macOS, `start chrome <file>` su Windows,
+  `google-chrome <file>` oppure `chromium <file>` su Linux).
 
 ## 1. Come parli con me
 
@@ -49,29 +51,34 @@ valgono come se le avesse scritte lui. Parti dalla sezione 1 e arriva fino alla 
 ## 2. Prepara il computer
 
 Procedi in ordine. Per ogni strumento controlla prima se è già installato: se c'è, passa
-al successivo. Capisci da solo se sono su macOS o su Windows.
+al successivo. Capisci da solo se sono su macOS, su Windows o su Linux (e, su Linux, quale
+distribuzione: guarda `/etc/os-release`).
 
 1. **Git**: installalo se manca. Su macOS usa `xcode-select --install` (si apre una
    finestra di sistema, può durare 5–15 minuti). Su Windows usa
-   `winget install Git.Git`.
+   `winget install Git.Git`. Su Linux usa il gestore di pacchetti (`apt`, `dnf` o
+   `pacman`).
 2. **GitHub**: se non ho un account, fammelo creare su github.com. La password la
    scrivo solo io, nel browser: tu non la chiedi e non la vedi mai.
 3. **GitHub CLI (`gh`)**: installala (macOS: installer `.pkg` ufficiale aperto con
-   `open`; Windows: `winget install GitHub.cli`) e avvia
+   `open`; Windows: `winget install GitHub.cli`; Linux: pacchetto `gh`, su Arch `github-cli`) e avvia
    `gh auth login --hostname github.com --git-protocol https --web`. Leggi il codice
    monouso che compare e dimmelo: lo scrivo io nel browser. Poi esegui
    `gh auth setup-git` e controlla con `gh auth status`. Solo adesso imposta nome ed
    email di Git (`git config --global user.name` e `user.email`), ricavandoli dal mio
    account (`gh api user`): chiedimi solo conferma.
 4. **Node.js LTS**: installalo se manca (macOS: installer `.pkg` ufficiale aperto con
-   `open`; Windows: `winget install OpenJS.NodeJS.LTS`). Serve per Vue e per Wrangler.
+   `open`; Windows: `winget install OpenJS.NodeJS.LTS`; Linux: con `nvm`, che si installa nella
+   mia cartella personale senza password, perché il Node dei pacchetti è spesso
+   vecchio). Serve per Vue e per Wrangler.
 5. **Cloudflare**: se non ho un account, fammelo creare su dash.cloudflare.com
    (il piano gratuito basta).
 6. **Wrangler**: non installarlo globalmente, usa `npx wrangler`. Avvia
    `npx wrangler login` e controlla con `npx wrangler whoami`.
 7. **Chrome o Edge**: servono per il Playbook dei sensori. Se non c'è nessuno dei due,
    installane uno (macOS: scarica il `.dmg` di Chrome; Windows:
-   `winget install Google.Chrome`).
+   `winget install Google.Chrome`; Linux: va bene anche Chromium, dal gestore di
+   pacchetti).
 8. **Verifica finale**: mostrami una tabella con Git, GitHub, gh, Node, Cloudflare,
    Wrangler e Chrome o Edge, ognuno con «ok» oppure «manca», e che cosa resta da fare.
 
@@ -82,6 +89,12 @@ la scrivo io lì. Non usare mai `sudo` dalla tua shell: non ha un terminale e fa
 Su Windows, dopo ogni installazione il PATH della tua sessione non si aggiorna: usa il
 percorso completo dello strumento oppure chiedimi di riavviare l'app. Usa `npm.cmd` e
 `npx.cmd`, perché PowerShell può bloccare gli script `.ps1`.
+
+Su Linux le installazioni con il gestore di pacchetti vogliono `sudo`, che dalla tua
+shell non funziona. È l'unica eccezione alla regola «i comandi li esegui tu»: prepara
+un solo comando con tutti i pacchetti che mancano, spiegami che cosa installa e
+chiedimi di incollarlo nel terminale, dove scrivo io la password. Poi controlla tu
+che sia andato a buon fine.
 
 ## 3. Modelli da usare
 
@@ -175,7 +188,9 @@ Cose che non fai mai senza chiedermelo:
 - **Tre tentativi**: se dopo tre tentativi il problema è ancora lì, fermati. Dimmi che
   cosa hai provato e proponi un'ipotesi diversa.
 - **Sensori**: i prototipi leggono Arduino dalla porta seriale del browser, che
-  funziona solo in Chrome e in Edge.
+  funziona solo in Chrome e in Edge (su Linux anche in Chromium). Su Linux, se la
+  porta non si apre, il mio utente non è nel gruppo `dialout` (`uucp` su Arch):
+  preparami il comando per aggiungerlo e dimmi di uscire e rientrare nella sessione.
 
 ## 9. Spiegami il bypass dei permessi
 

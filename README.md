@@ -18,7 +18,9 @@ di design di UNIRSM, 9–11 dicembre 2026.
 
 1. Installa [Claude Code](https://claude.ai/claude-code/desktop-download) e apri una
    conversazione nuova. Quando l'app chiede la cartella di lavoro, scegli la cartella
-   Documenti.
+   Documenti. Funziona su macOS, Windows e Linux; su Linux, se l'app non è disponibile
+   per la tua distribuzione, usa Claude Code dal terminale
+   ([istruzioni](https://code.claude.com/docs/en/setup)).
 2. Scrivi questo messaggio:
 
    ```text
