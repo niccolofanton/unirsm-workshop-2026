@@ -11,18 +11,27 @@ di design di UNIRSM, 9–11 dicembre 2026.
 |---|---|
 | [`slides.pdf`](slides.pdf) | La presentazione del workshop |
 | [`PROMPT.md`](PROMPT.md) | Il prompt che prepara Claude Code e il computer |
+| [`CLAUDE.md`](CLAUDE.md) | Dice all'agente da dove partire quando apre questa cartella |
 | [`playground/`](playground) | Il Playbook dei sensori: la pagina, la guida e il firmware Arduino |
 
 ## Si parte da qui
 
 1. Installa [Claude Code](https://claude.ai/claude-code/desktop-download) e apri una
    conversazione nuova.
-2. Apri [`PROMPT.md`](PROMPT.md), copia tutto il testo sotto la riga e incollalo come
-   primo messaggio.
+2. Scrivi questo messaggio:
+
+   ```text
+   Clona https://github.com/niccolofanton/unirsm-workshop-2026 e segui le istruzioni di PROMPT.md
+   ```
+
 3. Segui le domande dell'agente: installa Git, GitHub CLI, Node e Wrangler e ti fa
    accedere a GitHub e a Cloudflare.
 
-Alla fine il computer è pronto e l'agente conosce le regole del workshop.
+Alla fine il computer è pronto, l'agente conosce le regole del workshop e hai i
+materiali in una cartella.
+
+In alternativa apri [`PROMPT.md`](PROMPT.md), copia il testo sotto la riga e incollalo
+come primo messaggio.
 
 ## Cosa fa il prompt
 

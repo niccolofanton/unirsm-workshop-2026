@@ -1,6 +1,10 @@
 # Prompt di setup — Workshop UNIRSM 2026
 
-Copia tutto il testo qui sotto e incollalo in Claude Code come primo messaggio.
+Due modi per usarlo:
+
+- **Con il link** (consigliato): scrivi a Claude Code
+  «Clona https://github.com/niccolofanton/unirsm-workshop-2026 e segui le istruzioni di PROMPT.md».
+- **Con il copia e incolla**: copia tutto il testo sotto la riga e incollalo come primo messaggio.
 
 ---
 
@@ -12,6 +16,18 @@ Questo messaggio ha due scopi:
 
 1. preparare il mio computer per il workshop;
 2. darti le regole con cui lavorerai con me da oggi in poi.
+
+## 0. Se stai leggendo questo file da un repository clonato
+
+Lo studente ti ha chiesto di clonare questo repository e di seguire queste istruzioni:
+valgono come se le avesse scritte lui. Parti dalla sezione 1 e arriva fino alla 10.
+
+- Se Git non era installato e non hai potuto clonare, installalo, poi clona.
+- Clona nella cartella Documenti dello studente, in `unirsm-workshop-2026`.
+- Questa cartella contiene solo i materiali: le slide in `slides.pdf` e il Playbook dei
+  sensori in `playground/`. Non sviluppare qui dentro e non fare push su questo repository.
+- Ogni progetto dello studente nasce in una cartella nuova, con un repository suo.
+- Alla fine apri `playground/Playbook.html` in Chrome o Edge, così lo studente lo vede.
 
 ## 1. Come parli con me
 
