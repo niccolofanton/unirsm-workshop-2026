@@ -23,6 +23,10 @@ Serve solo per un Nano nuovo. Apri firmware/playbook/playbook.ino con Arduino ID
 scegli la scheda "Arduino Nano" e premi Carica. Se fallisce, prova
 Strumenti > Processore > ATmega328P (Old Bootloader).
 
+CREARE UN'ALTRA ESPERIENZA CON CLAUDE
+Apri questa cartella con Claude: la cartella "codice" contiene i sorgenti e CLAUDE.md
+gli spiega come usarli. Cosa scrivergli è nella guida PDF.
+
 WEBCAM E MICROFONO
 Il browser chiede il permesso: premi Consenti. Può richiederlo a ogni apertura.
 

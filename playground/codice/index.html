@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Playbook · Sensori</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <img class="logo" src="assets/monogrid.svg" alt="MONOGRID"><span class="sub">PLAYBOOK</span>
+    </div>
+
+    <div class="workspace">
+      <div class="ws-title">Sensor Lab</div>
+      <div class="ws-sub">Microcontrollore · Browser</div>
+    </div>
+
+    <nav>
+      <a class="nav-item" data-route="overview"><span class="ico">▦</span>Overview</a>
+      <a class="nav-item" data-route="wiring"><span class="ico">⌁</span>Collegamenti</a>
+      <div class="nav-label">Microcontrollore</div>
+      <div id="nav-serial"></div>
+      <div class="nav-label">Browser</div>
+      <div id="nav-browser"></div>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="conn">
+        <span class="dot" id="conn-dot"></span>
+        <div>
+          <div id="conn-label">Non connesso</div>
+          <div class="mono dim" id="conn-rate">— Hz</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <h1 id="page-title">Overview</h1>
+      <div class="top-actions">
+        <button class="btn ghost" id="btn-schema" title="Schema di collegamento (S)" hidden>⌁ Schema</button>
+        <button class="btn ghost" id="btn-full" title="Schermo intero (F)">⛶ Fullscreen</button>
+      </div>
+    </header>
+
+    <section id="view"></section>
+
+    <div class="dock">
+      <button class="btn primary" id="btn-connect">Connetti scheda</button>
+      <label class="chip">
+        <span class="dim">Baud</span>
+        <select id="baud" class="mono">
+          <option>9600</option><option>57600</option><option selected>115200</option>
+        </select>
+      </label>
+      <label class="chip toggle">
+        <input type="checkbox" id="sim">
+        <span>Simulazione</span>
+      </label>
+      <div class="dock-line mono dim" id="last-line">in attesa di dati…</div>
+    </div>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
